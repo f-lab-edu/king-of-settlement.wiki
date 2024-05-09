@@ -1,1 +1,1 @@
-Welcome to the king-of-accounting wiki!
+Welcome to the king-of-settlement wiki!
